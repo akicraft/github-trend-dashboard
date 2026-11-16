@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-11-09T03:48:10.077Z",
+  "updatedAt": "2026-11-16T03:57:39.277Z",
   "period": "weekly",
   "sourceUrl": "https://github.com/trending?since=weekly",
   "count": 10,
   "insights": {
-    "headline": "コーディングエージェント／スキルが 6 件（上位の中心）。横断的な偏りとして見る。",
+    "headline": "コーディングエージェント／スキルが 4 件（上位の中心）。横断的な偏りとして見る。",
     "languages": [
       {
-        "name": "TypeScript",
+        "name": "Python",
         "count": 4,
         "repos": [
-          "thedotmack/claude-mem",
-          "milind-soni/OpenMausBot",
-          "pingdotgg/t3code",
-          "Renhuai123/ziwei-doushu"
+          "anthropics/skills",
+          "sherlock-project/sherlock",
+          "ZhuLinsen/daily_stock_analysis",
+          "google/elephant-goldfish-model"
         ]
       },
       {
-        "name": "Python",
+        "name": "TypeScript",
         "count": 3,
         "repos": [
-          "NVIDIA/auto-ontology",
-          "anthropics/skills",
-          "D4Vinci/Scrapling"
+          "meta/astryx",
+          "backnotprop/plannotator",
+          "milind-soni/OpenMausBot"
         ]
       },
       {
-        "name": "CSS",
+        "name": "C++",
         "count": 1,
         "repos": [
-          "Nutlope/hallmark"
+          "google-deepmind/mujoco"
+        ]
+      },
+      {
+        "name": "Ruby",
+        "count": 1,
+        "repos": [
+          "we-promise/sure"
         ]
       },
       {
         "name": "Rust",
         "count": 1,
         "repos": [
-          "max-sixty/worktrunk"
-        ]
-      },
-      {
-        "name": "Shell",
-        "count": 1,
-        "repos": [
-          "Donchitos/Claude-Code-Game-Studios"
+          "vercel-labs/agent-browser"
         ]
       }
     ],
@@ -51,14 +51,12 @@
       {
         "id": "agent-skills",
         "label": "コーディングエージェント／スキル",
-        "count": 6,
+        "count": 4,
         "repos": [
-          "NVIDIA/auto-ontology",
-          "thedotmack/claude-mem",
-          "max-sixty/worktrunk",
+          "meta/astryx",
           "anthropics/skills",
-          "Donchitos/Claude-Code-Game-Studios",
-          "Nutlope/hallmark"
+          "vercel-labs/agent-browser",
+          "ZhuLinsen/daily_stock_analysis"
         ]
       },
       {
@@ -66,126 +64,126 @@
         "label": "エディタ／開発ツール",
         "count": 1,
         "repos": [
-          "max-sixty/worktrunk"
+          "vercel-labs/agent-browser"
         ]
       }
     ],
     "momentum": {
-      "max": 15379,
-      "median": 6443
+      "max": 13501,
+      "median": 5060
     }
   },
-  "trendComment": "コーディングエージェント／スキルが 6 件（上位の中心）。横断的な偏りとして見る。\n言語: TypeScript(4)、Python(3)、CSS(1)\nテーマ: コーディングエージェント／スキル(6)、エディタ／開発ツール(1)\n週間スター増分 最大 +15,379、中央値 +6,443",
+  "trendComment": "コーディングエージェント／スキルが 4 件（上位の中心）。横断的な偏りとして見る。\n言語: Python(4)、TypeScript(3)、C++(1)\nテーマ: コーディングエージェント／スキル(4)、エディタ／開発ツール(1)\n週間スター増分 最大 +13,501、中央値 +5,060",
   "repos": [
     {
       "rank": 1,
-      "name": "NVIDIA/auto-ontology",
-      "url": "https://github.com/NVIDIA/auto-ontology",
-      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-      "language": "Python",
-      "stars": 10519,
-      "forks": 856,
-      "starsThisPeriod": 9327,
-      "summaryJa": "Auto Ontology は、データ上にセマンティックなグラフベースの推論レイヤーを構築するための Python フレームワークです。これにより、決定論的なクエリの生成、コンテキストの取得の向上、LLM およびエージェントのワークフロー…"
+      "name": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars": 29016,
+      "forks": 2266,
+      "starsThisPeriod": 13501,
+      "summaryJa": "完全にカスタマイズ可能でエージェント対応のオープンソース設計システム"
     },
     {
       "rank": 2,
-      "name": "thedotmack/claude-mem",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "language": "TypeScript",
-      "stars": 114981,
-      "forks": 9984,
-      "starsThisPeriod": 6443,
-      "summaryJa": "すべてのエージェントのセッション全体で永続的なコンテキスト – セッション中のエージェントの行動をすべてキャプチャし、AI で圧縮して、関連するコンテキストを将来のセッションに挿入します。 Claude Code、OpenClaw、Cod…"
-    },
-    {
-      "rank": 3,
-      "name": "max-sixty/worktrunk",
-      "url": "https://github.com/max-sixty/worktrunk",
-      "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-      "language": "Rust",
-      "stars": 12152,
-      "forks": 469,
-      "starsThisPeriod": 2313,
-      "summaryJa": "Worktrunk は Git ワークツリー管理用の CLI であり、並列 AI エージェント ワークフロー向けに設計されています。"
-    },
-    {
-      "rank": 4,
       "name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 189791,
-      "forks": 22361,
-      "starsThisPeriod": 3169,
+      "stars": 195452,
+      "forks": 22969,
+      "starsThisPeriod": 6077,
       "summaryJa": "エージェント スキルのパブリック リポジトリ"
     },
     {
+      "rank": 3,
+      "name": "sherlock-project/sherlock",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
+      "language": "Python",
+      "stars": 112605,
+      "forks": 12997,
+      "starsThisPeriod": 10412,
+      "summaryJa": "ソーシャル ネットワーク全体でユーザー名に基づいてソーシャル メディア アカウントを追跡する"
+    },
+    {
+      "rank": 4,
+      "name": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars": 11973,
+      "forks": 1090,
+      "starsThisPeriod": 1719,
+      "summaryJa": "エージェントの最新情報を常に把握できるワークスペース - ワンクリックで、コードの形成、決定、計画、注釈付け、コードのレビュー、チームとの共有、すべてのフィードバックのエージェントへの送信が可能です。"
+    },
+    {
       "rank": 5,
-      "name": "Donchitos/Claude-Code-Game-Studios",
-      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
-      "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-      "language": "Shell",
-      "stars": 37074,
-      "forks": 4882,
-      "starsThisPeriod": 5235,
-      "summaryJa": "Claude Code を完全なゲーム開発スタジオに変えます。49 の AI エージェント、72 のワークフロー スキル、実際のスタジオ階層を反映した完全な調整システムです。"
+      "name": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "language": "Rust",
+      "stars": 51702,
+      "forks": 3617,
+      "starsThisPeriod": 4217,
+      "summaryJa": "AI エージェント用のブラウザ自動化 CLI"
     },
     {
       "rank": 6,
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "stars": 72573,
+      "forks": 57592,
+      "starsThisPeriod": 4548,
+      "summaryJa": "LLM 主導のマルチマーケット株式インテリジェント分析システム: マルチソース相場、リアルタイム ニュース、意思決定ボード、自動プッシュにより、コストゼロのスケジュールされた運用をサポートします。マルチソース市場データ、リアルタイム ニュ…"
+    },
+    {
+      "rank": 7,
+      "name": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure",
+      "description": "The personal finance app for everyone (by everyone)",
+      "language": "Ruby",
+      "stars": 15754,
+      "forks": 1380,
+      "starsThisPeriod": 4556,
+      "summaryJa": "みんなのための（みんなによる）パーソナルファイナンスアプリ"
+    },
+    {
+      "rank": 8,
       "name": "milind-soni/OpenMausBot",
       "url": "https://github.com/milind-soni/OpenMausBot",
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
-      "stars": 18535,
-      "forks": 2566,
-      "starsThisPeriod": 7621,
+      "stars": 23543,
+      "forks": 3271,
+      "starsThisPeriod": 5463,
       "summaryJa": "ボットが使用できる仮想マシンを備えたオープンソースの Grok Bot 代替ツール"
     },
     {
-      "rank": 7,
-      "name": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "",
-      "language": "TypeScript",
-      "stars": 52681,
-      "forks": 10036,
-      "starsThisPeriod": 15379,
-      "summaryJa": ""
-    },
-    {
-      "rank": 8,
-      "name": "Nutlope/hallmark",
-      "url": "https://github.com/Nutlope/hallmark",
-      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "language": "CSS",
-      "stars": 51068,
-      "forks": 2718,
-      "starsThisPeriod": 6356,
-      "summaryJa": "クロード コード、カーソル、コーデックスの AI スロップ対策設計スキル。"
-    },
-    {
       "rank": 9,
-      "name": "Renhuai123/ziwei-doushu",
-      "url": "https://github.com/Renhuai123/ziwei-doushu",
-      "description": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据",
-      "language": "TypeScript",
-      "stars": 17053,
-      "forks": 3301,
-      "starsThisPeriod": 4191,
-      "summaryJa": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据"
+      "name": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "description": "Open-source plugin for designing and reviewing software with agents",
+      "language": "Python",
+      "stars": 19874,
+      "forks": 1477,
+      "starsThisPeriod": 5060,
+      "summaryJa": "エージェントを使用してソフトウェアを設計およびレビューするためのオープンソース プラグイン"
     },
     {
       "rank": 10,
-      "name": "D4Vinci/Scrapling",
-      "url": "https://github.com/D4Vinci/Scrapling",
-      "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-      "language": "Python",
-      "stars": 99975,
-      "forks": 10453,
-      "starsThisPeriod": 8342,
-      "summaryJa": "🕷️ 単一のリクエストから本格的なクロールまですべてを処理する最高の Web スクレイピング フレームワーク!恥ずかしがらずに、ここに参加してください: https://discord.gg/EMgGbDceNQ、毎日のヒントやコツにつ…"
+      "name": "google-deepmind/mujoco",
+      "url": "https://github.com/google-deepmind/mujoco",
+      "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
+      "language": "C++",
+      "stars": 18095,
+      "forks": 2215,
+      "starsThisPeriod": 1922,
+      "summaryJa": "接触による多関節ダイナミクス。汎用の物理シミュレータ。"
     }
   ]
 }
