@@ -1,49 +1,43 @@
 {
-  "updatedAt": "2026-11-16T03:57:39.277Z",
+  "updatedAt": "2026-11-23T04:53:50.059Z",
   "period": "weekly",
   "sourceUrl": "https://github.com/trending?since=weekly",
   "count": 10,
   "insights": {
-    "headline": "コーディングエージェント／スキルが 4 件（上位の中心）。横断的な偏りとして見る。",
+    "headline": "コーディングエージェント／スキルが 7 件（上位の中心）。横断的な偏りとして見る。",
     "languages": [
       {
-        "name": "Python",
-        "count": 4,
-        "repos": [
-          "anthropics/skills",
-          "sherlock-project/sherlock",
-          "ZhuLinsen/daily_stock_analysis",
-          "google/elephant-goldfish-model"
-        ]
-      },
-      {
         "name": "TypeScript",
-        "count": 3,
+        "count": 6,
         "repos": [
-          "meta/astryx",
           "backnotprop/plannotator",
-          "milind-soni/OpenMausBot"
+          "google-labs-code/stitch-skills",
+          "GoogleChrome/modern-web-guidance-src",
+          "ChromeDevTools/chrome-devtools-mcp",
+          "ag-ui-protocol/ag-ui",
+          "meta/astryx"
         ]
       },
       {
-        "name": "C++",
-        "count": 1,
+        "name": "Python",
+        "count": 2,
         "repos": [
-          "google-deepmind/mujoco"
+          "mvanhorn/last30days-skill",
+          "tradermonty/claude-trading-skills"
         ]
       },
       {
-        "name": "Ruby",
+        "name": "Go",
         "count": 1,
         "repos": [
-          "we-promise/sure"
+          "alibaba/open-code-review"
         ]
       },
       {
-        "name": "Rust",
+        "name": "Objective-C",
         "count": 1,
         "repos": [
-          "vercel-labs/agent-browser"
+          "pookjw/HermesEnabler"
         ]
       }
     ],
@@ -51,139 +45,143 @@
       {
         "id": "agent-skills",
         "label": "コーディングエージェント／スキル",
-        "count": 4,
+        "count": 7,
         "repos": [
-          "meta/astryx",
-          "anthropics/skills",
-          "vercel-labs/agent-browser",
-          "ZhuLinsen/daily_stock_analysis"
+          "google-labs-code/stitch-skills",
+          "GoogleChrome/modern-web-guidance-src",
+          "alibaba/open-code-review",
+          "mvanhorn/last30days-skill",
+          "tradermonty/claude-trading-skills",
+          "ag-ui-protocol/ag-ui",
+          "meta/astryx"
         ]
       },
       {
         "id": "devtools",
         "label": "エディタ／開発ツール",
-        "count": 1,
+        "count": 2,
         "repos": [
-          "vercel-labs/agent-browser"
+          "google-labs-code/stitch-skills",
+          "ChromeDevTools/chrome-devtools-mcp"
         ]
       }
     ],
     "momentum": {
-      "max": 13501,
-      "median": 5060
+      "max": 4731,
+      "median": 3575
     }
   },
-  "trendComment": "コーディングエージェント／スキルが 4 件（上位の中心）。横断的な偏りとして見る。\n言語: Python(4)、TypeScript(3)、C++(1)\nテーマ: コーディングエージェント／スキル(4)、エディタ／開発ツール(1)\n週間スター増分 最大 +13,501、中央値 +5,060",
+  "trendComment": "コーディングエージェント／スキルが 7 件（上位の中心）。横断的な偏りとして見る。\n言語: TypeScript(6)、Python(2)、Go(1)\nテーマ: コーディングエージェント／スキル(7)、エディタ／開発ツール(2)\n週間スター増分 最大 +4,731、中央値 +3,575",
   "repos": [
     {
       "rank": 1,
-      "name": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "language": "TypeScript",
-      "stars": 29016,
-      "forks": 2266,
-      "starsThisPeriod": 13501,
-      "summaryJa": "完全にカスタマイズ可能でエージェント対応のオープンソース設計システム"
-    },
-    {
-      "rank": 2,
-      "name": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "stars": 195452,
-      "forks": 22969,
-      "starsThisPeriod": 6077,
-      "summaryJa": "エージェント スキルのパブリック リポジトリ"
-    },
-    {
-      "rank": 3,
-      "name": "sherlock-project/sherlock",
-      "url": "https://github.com/sherlock-project/sherlock",
-      "description": "Hunt down social media accounts by username across social networks",
-      "language": "Python",
-      "stars": 112605,
-      "forks": 12997,
-      "starsThisPeriod": 10412,
-      "summaryJa": "ソーシャル ネットワーク全体でユーザー名に基づいてソーシャル メディア アカウントを追跡する"
-    },
-    {
-      "rank": 4,
       "name": "backnotprop/plannotator",
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 11973,
-      "forks": 1090,
-      "starsThisPeriod": 1719,
+      "stars": 14487,
+      "forks": 1432,
+      "starsThisPeriod": 2815,
       "summaryJa": "エージェントの最新情報を常に把握できるワークスペース - ワンクリックで、コードの形成、決定、計画、注釈付け、コードのレビュー、チームとの共有、すべてのフィードバックのエージェントへの送信が可能です。"
     },
     {
+      "rank": 2,
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 11990,
+      "forks": 1477,
+      "starsThisPeriod": 2683,
+      "summaryJa": "Stitch MCP サーバーと連携するように設計されたエージェント スキルのライブラリ。各スキルは、Antigravity、Gemini CLI、Claude Code、Cursor などのコーディング エージェントとの互換性を保つため…"
+    },
+    {
+      "rank": 3,
+      "name": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "language": "TypeScript",
+      "stars": 10270,
+      "forks": 812,
+      "starsThisPeriod": 3575,
+      "summaryJa": "最新の Web ベスト プラクティスを使用してコーディング エージェントを最新の状態に保ちます"
+    },
+    {
+      "rank": 4,
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 55473,
+      "forks": 4609,
+      "starsThisPeriod": 3700,
+      "summaryJa": "安全、高速、効率的で、アリババの規模で実証済みです。ハイブリッド アーキテクチャ コード レビュー ツール: 決定論的パイプライン + LLM エージェント、正確な行レベルのコメント、組み込みの多言語ルールセット (NPE、スレッド セー…"
+    },
+    {
       "rank": 5,
-      "name": "vercel-labs/agent-browser",
-      "url": "https://github.com/vercel-labs/agent-browser",
-      "description": "Browser automation CLI for AI agents",
-      "language": "Rust",
-      "stars": 51702,
-      "forks": 3617,
-      "starsThisPeriod": 4217,
-      "summaryJa": "AI エージェント用のブラウザ自動化 CLI"
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars": 72885,
+      "forks": 6435,
+      "starsThisPeriod": 4731,
+      "summaryJa": "Reddit、X、YouTube、HN、Polymarket、Web にわたるあらゆるトピックを調査し、根拠のある要約を合成する AI エージェント スキル"
     },
     {
       "rank": 6,
-      "name": "ZhuLinsen/daily_stock_analysis",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "language": "Python",
-      "stars": 72573,
-      "forks": 57592,
-      "starsThisPeriod": 4548,
-      "summaryJa": "LLM 主導のマルチマーケット株式インテリジェント分析システム: マルチソース相場、リアルタイム ニュース、意思決定ボード、自動プッシュにより、コストゼロのスケジュールされた運用をサポートします。マルチソース市場データ、リアルタイム ニュ…"
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 58884,
+      "forks": 4919,
+      "starsThisPeriod": 2268,
+      "summaryJa": "コーディング エージェント用の Chrome DevTools"
     },
     {
       "rank": 7,
-      "name": "we-promise/sure",
-      "url": "https://github.com/we-promise/sure",
-      "description": "The personal finance app for everyone (by everyone)",
-      "language": "Ruby",
-      "stars": 15754,
-      "forks": 1380,
-      "starsThisPeriod": 4556,
-      "summaryJa": "みんなのための（みんなによる）パーソナルファイナンスアプリ"
+      "name": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "language": "Python",
+      "stars": 7823,
+      "forks": 1499,
+      "starsThisPeriod": 2616,
+      "summaryJa": "株式投資家やトレーダー向けのクロード コード スキル — 市場分析、テクニカル チャート、経済カレンダー、スクリーナー、トレーディング戦略開発。"
     },
     {
       "rank": 8,
-      "name": "milind-soni/OpenMausBot",
-      "url": "https://github.com/milind-soni/OpenMausBot",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "name": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars": 23543,
-      "forks": 3271,
-      "starsThisPeriod": 5463,
-      "summaryJa": "ボットが使用できる仮想マシンを備えたオープンソースの Grok Bot 代替ツール"
+      "stars": 21240,
+      "forks": 2158,
+      "starsThisPeriod": 3620,
+      "summaryJa": "AG-UI: エージェントとユーザーの対話プロトコル。エージェントをフロントエンド アプリケーションに導入します。"
     },
     {
       "rank": 9,
-      "name": "google/elephant-goldfish-model",
-      "url": "https://github.com/google/elephant-goldfish-model",
-      "description": "Open-source plugin for designing and reviewing software with agents",
-      "language": "Python",
-      "stars": 19874,
-      "forks": 1477,
-      "starsThisPeriod": 5060,
-      "summaryJa": "エージェントを使用してソフトウェアを設計およびレビューするためのオープンソース プラグイン"
+      "name": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars": 32298,
+      "forks": 2535,
+      "starsThisPeriod": 3626,
+      "summaryJa": "完全にカスタマイズ可能でエージェント対応のオープンソース設計システム"
     },
     {
       "rank": 10,
-      "name": "google-deepmind/mujoco",
-      "url": "https://github.com/google-deepmind/mujoco",
-      "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
-      "language": "C++",
-      "stars": 18095,
-      "forks": 2215,
-      "starsThisPeriod": 1922,
-      "summaryJa": "接触による多関節ダイナミクス。汎用の物理シミュレータ。"
+      "name": "pookjw/HermesEnabler",
+      "url": "https://github.com/pookjw/HermesEnabler",
+      "description": "Enable Hermès Watch Faces on any Apple Watch devices",
+      "language": "Objective-C",
+      "stars": 2411,
+      "forks": 200,
+      "starsThisPeriod": 461,
+      "summaryJa": "すべての Apple Watch デバイスで Hermès Watch Faces を有効にする"
     }
   ]
 }
