@@ -1,37 +1,55 @@
 {
-  "updatedAt": "2026-11-30T05:19:34.396Z",
+  "updatedAt": "2026-12-07T05:22:34.012Z",
   "period": "weekly",
   "sourceUrl": "https://github.com/trending?since=weekly",
   "count": 10,
   "insights": {
-    "headline": "コーディングエージェント／スキルが 8 件（上位の中心）。横断的な偏りとして見る。",
+    "headline": "コーディングエージェント／スキルが 4 件（上位の中心）。横断的な偏りとして見る。",
     "languages": [
       {
-        "name": "TypeScript",
-        "count": 7,
+        "name": "Python",
+        "count": 4,
         "repos": [
-          "backnotprop/plannotator",
-          "google-labs-code/stitch-skills",
-          "GoogleChrome/modern-web-guidance-src",
-          "n8n-io/nod",
-          "ChromeDevTools/chrome-devtools-mcp",
-          "ag-ui-protocol/ag-ui",
-          "meta/astryx"
+          "p-e-w/heretic",
+          "mvanhorn/last30days-skill",
+          "zhouxiaoka/autoclip",
+          "elementalsouls/Claude-BugHunter"
         ]
       },
       {
-        "name": "Python",
+        "name": "TypeScript",
         "count": 2,
         "repos": [
-          "mvanhorn/last30days-skill",
-          "tradermonty/claude-trading-skills"
+          "stablyai/orca",
+          "thesysdev/openui"
         ]
       },
       {
-        "name": "Go",
+        "name": "C++",
         "count": 1,
         "repos": [
-          "alibaba/open-code-review"
+          "kunkundi/crossdesk"
+        ]
+      },
+      {
+        "name": "HTML",
+        "count": 1,
+        "repos": [
+          "cathrynlavery/diagram-design"
+        ]
+      },
+      {
+        "name": "Lean",
+        "count": 1,
+        "repos": [
+          "anthropics/formal-math"
+        ]
+      },
+      {
+        "name": "Unknown",
+        "count": 1,
+        "repos": [
+          "VoltAgent/awesome-design-md"
         ]
       }
     ],
@@ -39,144 +57,139 @@
       {
         "id": "agent-skills",
         "label": "コーディングエージェント／スキル",
-        "count": 8,
+        "count": 4,
         "repos": [
-          "google-labs-code/stitch-skills",
-          "GoogleChrome/modern-web-guidance-src",
-          "n8n-io/nod",
-          "alibaba/open-code-review",
           "mvanhorn/last30days-skill",
-          "tradermonty/claude-trading-skills",
-          "ag-ui-protocol/ag-ui",
-          "meta/astryx"
+          "stablyai/orca",
+          "elementalsouls/Claude-BugHunter",
+          "cathrynlavery/diagram-design"
         ]
       },
       {
-        "id": "devtools",
-        "label": "エディタ／開発ツール",
-        "count": 2,
+        "id": "local-ai",
+        "label": "ローカル／自前ホストAI",
+        "count": 1,
         "repos": [
-          "google-labs-code/stitch-skills",
-          "ChromeDevTools/chrome-devtools-mcp"
+          "zhouxiaoka/autoclip"
         ]
       }
     ],
     "momentum": {
-      "max": 4898,
-      "median": 1803
+      "max": 15240,
+      "median": 4233
     }
   },
-  "trendComment": "コーディングエージェント／スキルが 8 件（上位の中心）。横断的な偏りとして見る。\n言語: TypeScript(7)、Python(2)、Go(1)\nテーマ: コーディングエージェント／スキル(8)、エディタ／開発ツール(2)\n週間スター増分 最大 +4,898、中央値 +1,803",
+  "trendComment": "コーディングエージェント／スキルが 4 件（上位の中心）。横断的な偏りとして見る。\n言語: Python(4)、TypeScript(2)、C++(1)\nテーマ: コーディングエージェント／スキル(4)、ローカル／自前ホストAI(1)\n週間スター増分 最大 +15,240、中央値 +4,233",
   "repos": [
     {
       "rank": 1,
-      "name": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "stars": 15727,
-      "forks": 1459,
-      "starsThisPeriod": 1370,
-      "summaryJa": "エージェントの最新情報を常に把握できるワークスペース - ワンクリックで、コードの形成、決定、計画、注釈付け、コードのレビュー、チームとの共有、すべてのフィードバックのエージェントへの送信が可能です。"
+      "name": "anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "stars": 2154,
+      "forks": 278,
+      "starsThisPeriod": 949,
+      "summaryJa": ""
     },
     {
       "rank": 2,
-      "name": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 14451,
-      "forks": 1759,
-      "starsThisPeriod": 2387,
-      "summaryJa": "Stitch MCP サーバーと連携するように設計されたエージェント スキルのライブラリ。各スキルは、Antigravity、Gemini CLI、Claude Code、Cursor などのコーディング エージェントとの互換性を保つため…"
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 136021,
+      "forks": 14920,
+      "starsThisPeriod": 5939,
+      "summaryJa": "人気ブランドのデザイン システムによる DESIGN.md ファイル分析のコレクション。 1 つをプロジェクトにドロップすると、コーディング エージェントが一致する UI を生成します。"
     },
     {
       "rank": 3,
-      "name": "GoogleChrome/modern-web-guidance-src",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "description": "Keep your coding agent up to date with the latest web best practices",
-      "language": "TypeScript",
-      "stars": 11817,
-      "forks": 825,
-      "starsThisPeriod": 1662,
-      "summaryJa": "最新の Web ベスト プラクティスを使用してコーディング エージェントを最新の状態に保ちます"
+      "name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 46102,
+      "forks": 8989,
+      "starsThisPeriod": 2057,
+      "summaryJa": "トレーニング不要の言語モデル変更: 検閲の削除、スロップの抑制、おべっかの軽減など"
     },
     {
       "rank": 4,
-      "name": "n8n-io/nod",
-      "url": "https://github.com/n8n-io/nod",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "language": "TypeScript",
-      "stars": 5327,
-      "forks": 779,
-      "starsThisPeriod": 2065,
-      "summaryJa": "独自のコンピュータを備えたオープンソースのパーソナル エージェント。請求書を追跡し、電話の準備をし、実際の Web サイトでのトライアルをキャンセルし、行動する前に質問します。選択したモデルのマシン上で実行されます。 n8nによる。"
-    },
-    {
-      "rank": 5,
-      "name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "stars": 57297,
-      "forks": 4686,
-      "starsThisPeriod": 1958,
-      "summaryJa": "安全、高速、効率的で、アリババの規模で実証済みです。ハイブリッド アーキテクチャ コード レビュー ツール: 決定論的パイプライン + LLM エージェント、正確な行レベルのコメント、組み込みの多言語ルールセット (NPE、スレッド セー…"
-    },
-    {
-      "rank": 6,
       "name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 77646,
-      "forks": 6971,
-      "starsThisPeriod": 4898,
+      "stars": 81556,
+      "forks": 7586,
+      "starsThisPeriod": 4233,
       "summaryJa": "Reddit、X、YouTube、HN、Polymarket、Web にわたるあらゆるトピックを調査し、根拠のある要約を合成する AI エージェント スキル"
     },
     {
-      "rank": 7,
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
+      "rank": 5,
+      "name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 22764,
+      "forks": 3133,
+      "starsThisPeriod": 4162,
+      "summaryJa": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 …"
+    },
+    {
+      "rank": 6,
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 59861,
-      "forks": 4842,
-      "starsThisPeriod": 1061,
-      "summaryJa": "コーディング エージェント用の Chrome DevTools"
+      "stars": 161012,
+      "forks": 10369,
+      "starsThisPeriod": 15240,
+      "summaryJa": "Orca を使用すると、独自のサブスクリプションでボットのフリートを実行できます (Claude Code、Grok、Agy、Codex など)。デスクトップ、モバイル、リモート ランタイムで利用可能です。"
+    },
+    {
+      "rank": 7,
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 19570,
+      "forks": 1471,
+      "starsThisPeriod": 3232,
+      "summaryJa": "生成 UI のオープン スタンダード"
     },
     {
       "rank": 8,
-      "name": "tradermonty/claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 9111,
-      "forks": 1564,
-      "starsThisPeriod": 1220,
-      "summaryJa": "株式投資家やトレーダー向けのクロード コード スキル — 市場分析、テクニカル チャート、経済カレンダー、スクリーナー、トレーディング戦略開発。"
+      "stars": 35990,
+      "forks": 3556,
+      "starsThisPeriod": 7983,
+      "summaryJa": "バグハンティングおよび外部レッドチーム作業用のクロード コード スキル バンドル - 85 のスキル、16 のスラッシュ コマンド、24 のコア脆弱性クラスにわたって厳選された 681 の開示レポート パターン、およびエンタープライズ I…"
     },
     {
       "rank": 9,
-      "name": "ag-ui-protocol/ag-ui",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "language": "TypeScript",
-      "stars": 22185,
-      "forks": 2160,
-      "starsThisPeriod": 1035,
-      "summaryJa": "AG-UI: エージェントとユーザーの対話プロトコル。エージェントをフロントエンド アプリケーションに導入します。"
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "stars": 12137,
+      "forks": 1349,
+      "starsThisPeriod": 2822,
+      "summaryJa": "Web クライアント アクセスをサポートする軽量のクロスプラットフォーム リモート デスクトップ ソフトウェア | Web クライアント アクセスをサポートする軽量のクロスプラットフォーム リモート デスクトップ ソフトウェア。"
     },
     {
       "rank": 10,
-      "name": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "language": "TypeScript",
-      "stars": 33926,
-      "forks": 2647,
-      "starsThisPeriod": 1803,
-      "summaryJa": "完全にカスタマイズ可能でエージェント対応のオープンソース設計システム"
+      "name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 80011,
+      "forks": 5615,
+      "starsThisPeriod": 4658,
+      "summaryJa": "Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi の編集図デザイン。 54種類の図表。自己完結型の HTML + SVG。影はありません。マーメイドスロップはあり…"
     }
   ]
 }
