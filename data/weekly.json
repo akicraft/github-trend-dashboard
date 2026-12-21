@@ -1,49 +1,55 @@
 {
-  "updatedAt": "2026-12-14T11:42:21.059Z",
+  "updatedAt": "2026-12-21T03:16:50.380Z",
   "period": "weekly",
   "sourceUrl": "https://github.com/trending?since=weekly",
   "count": 10,
   "insights": {
-    "headline": "コーディングエージェント／スキルが 6 件（上位の中心）。横断的な偏りとして見る。",
+    "headline": "コーディングエージェント／スキルが 5 件（上位の中心）。横断的な偏りとして見る。",
     "languages": [
       {
-        "name": "Python",
-        "count": 3,
-        "repos": [
-          "langbot-app/LangBot",
-          "RinDig/icm-architect",
-          "BitterSecurity/Decepticon"
-        ]
-      },
-      {
-        "name": "TypeScript",
-        "count": 3,
-        "repos": [
-          "koala73/worldmonitor",
-          "stablyai/orca",
-          "PurpleDoubleD/locally-uncensored"
-        ]
-      },
-      {
-        "name": "C++",
+        "name": "JavaScript",
         "count": 2,
         "repos": [
-          "jesdga95/basalt",
-          "Niko1221/Strata"
-        ]
-      },
-      {
-        "name": "JavaScript",
-        "count": 1,
-        "repos": [
+          "openai/plugins",
           "mksglu/context-mode"
         ]
       },
       {
+        "name": "Python",
+        "count": 2,
+        "repos": [
+          "BitterSecurity/Decepticon",
+          "google-gemini/gemini-skills"
+        ]
+      },
+      {
         "name": "Rust",
+        "count": 2,
+        "repos": [
+          "Ray-lea/Argus",
+          "magnitudedev/magnitude"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "count": 2,
+        "repos": [
+          "twobirdsfly/Hentai-Park",
+          "Leonxlnx/cinetic"
+        ]
+      },
+      {
+        "name": "Go",
         "count": 1,
         "repos": [
-          "magnitudedev/magnitude"
+          "abhinavxd/libredesk"
+        ]
+      },
+      {
+        "name": "HTML",
+        "count": 1,
+        "repos": [
+          "shanraisshan/claude-code-best-practice"
         ]
       }
     ],
@@ -51,25 +57,13 @@
       {
         "id": "agent-skills",
         "label": "コーディングエージェント／スキル",
-        "count": 6,
+        "count": 5,
         "repos": [
-          "mksglu/context-mode",
-          "langbot-app/LangBot",
-          "RinDig/icm-architect",
           "BitterSecurity/Decepticon",
-          "stablyai/orca",
-          "PurpleDoubleD/locally-uncensored"
-        ]
-      },
-      {
-        "id": "local-ai",
-        "label": "ローカル／自前ホストAI",
-        "count": 4,
-        "repos": [
+          "shanraisshan/claude-code-best-practice",
+          "Leonxlnx/cinetic",
           "mksglu/context-mode",
-          "langbot-app/LangBot",
-          "jesdga95/basalt",
-          "PurpleDoubleD/locally-uncensored"
+          "google-gemini/gemini-skills"
         ]
       },
       {
@@ -79,124 +73,132 @@
         "repos": [
           "mksglu/context-mode"
         ]
+      },
+      {
+        "id": "local-ai",
+        "label": "ローカル／自前ホストAI",
+        "count": 1,
+        "repos": [
+          "mksglu/context-mode"
+        ]
       }
     ],
     "momentum": {
-      "max": 19830,
-      "median": 4981
+      "max": 11319,
+      "median": 4510
     }
   },
-  "trendComment": "コーディングエージェント／スキルが 6 件（上位の中心）。横断的な偏りとして見る。\n言語: Python(3)、TypeScript(3)、C++(2)\nテーマ: コーディングエージェント／スキル(6)、ローカル／自前ホストAI(4)、エディタ／開発ツール(1)\n週間スター増分 最大 +19,830、中央値 +4,981",
+  "trendComment": "コーディングエージェント／スキルが 5 件（上位の中心）。横断的な偏りとして見る。\n言語: JavaScript(2)、Python(2)、Rust(2)\nテーマ: コーディングエージェント／スキル(5)、エディタ／開発ツール(1)、ローカル／自前ホストAI(1)\n週間スター増分 最大 +11,319、中央値 +4,510",
   "repos": [
     {
       "rank": 1,
-      "name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "stars": 19327,
-      "forks": 1632,
-      "starsThisPeriod": 8800,
-      "summaryJa": "モデルを GPU、RAM、SSD 全体に分散させ、日常の Mac や PC で実行できるオープンソースの推論エンジン。 Apple Silicon、NVIDIA、AMD、Intel、または単なる CPU で動作します。"
-    },
-    {
-      "rank": 2,
-      "name": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "stars": 39854,
-      "forks": 2825,
-      "starsThisPeriod": 3596,
-      "summaryJa": "ツールの出力をコーディング エージェントのコンテキスト ウィンドウから排除する無料のローカル プラグイン。サンドボックスおよび SQLite FTS5 検索では、コンテキスト内のバイト数が 99% 削減されます。 Claude Code、…"
-    },
-    {
-      "rank": 3,
-      "name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 24635,
-      "forks": 2562,
-      "starsThisPeriod": 4981,
-      "summaryJa": "チャットで機能する AI エージェント - 会話で AI を機能させます / ワークフロー、エージェント、ナレッジ、プラグイン / Discord 用のボット / Slack / LINE / Telegram / WeChat (Ent…"
-    },
-    {
-      "rank": 4,
-      "name": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "language": "Python",
-      "stars": 12157,
-      "forks": 1044,
-      "starsThisPeriod": 5251,
-      "summaryJa": "エージェント スキル: プロセス、アイデア、または問題を ICM ワークスペース (エージェント アーキテクチャとしてのフォルダー構造) に設計するか、既存のフォルダーを 1 つのフォルダーに再構築します。"
-    },
-    {
-      "rank": 5,
       "name": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 12909,
-      "forks": 2280,
-      "starsThisPeriod": 3924,
+      "stars": 21189,
+      "forks": 3568,
+      "starsThisPeriod": 9491,
       "summaryJa": "レッドチームの自律的ハッキングエージェント"
     },
     {
+      "rank": 2,
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 12471,
+      "forks": 1461,
+      "starsThisPeriod": 3746,
+      "summaryJa": "OpenAI プラグイン"
+    },
+    {
+      "rank": 3,
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 74496,
+      "forks": 7215,
+      "starsThisPeriod": 4495,
+      "summaryJa": "バイブコーディングからエージェントエンジニアリングまで - 練習すればクロードは完璧になります"
+    },
+    {
+      "rank": 4,
+      "name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 21581,
+      "forks": 2156,
+      "starsThisPeriod": 10070,
+      "summaryJa": "画像、ビデオ、オーディオ、小説、ゲーム リソース用のクロスプラットフォームのアダルト コンテンツ クライアント。統合検索、ランキング、読み取り、再生、購読、オフライン ダウンロード、プライバシー管理"
+    },
+    {
+      "rank": 5,
+      "name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 29483,
+      "forks": 979,
+      "starsThisPeriod": 11319,
+      "summaryJa": "Rust と GPUI Kit で構築された Windows 用の最新のタスク マネージャー。"
+    },
+    {
       "rank": 6,
-      "name": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "stars": 6966,
-      "forks": 1169,
-      "starsThisPeriod": 3397,
-      "summaryJa": "NVIDIA Blackwell 向けに最適化されたローカル推論エンジン"
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 7136,
+      "forks": 467,
+      "starsThisPeriod": 4287,
+      "summaryJa": "コーディング エージェントが監督する、コードからの映画のようなローンチ フィルムとモーション デザイン。"
     },
     {
       "rank": 7,
-      "name": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars": 94618,
-      "forks": 15014,
-      "starsThisPeriod": 2340,
-      "summaryJa": "オープンソースのリアルタイム グローバル インテリジェンス ダッシュボード、REST API、MCP サーバー - リアルタイムの地政学、紛争、輸送の難所、市場、カントリー リスク。"
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 43309,
+      "forks": 2853,
+      "starsThisPeriod": 4725,
+      "summaryJa": "ツールの出力をコーディング エージェントのコンテキスト ウィンドウから排除する無料のローカル プラグイン。サンドボックスおよび SQLite FTS5 検索では、コンテキスト内のバイト数が 99% 削減されます。 Claude Code、…"
     },
     {
       "rank": 8,
-      "name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 181705,
-      "forks": 11713,
-      "starsThisPeriod": 19830,
-      "summaryJa": "Orca を使用すると、独自のサブスクリプションでボットのフリートを実行できます (Claude Code、Grok、Agy、Codex など)。デスクトップ、モバイル、リモート ランタイムで利用可能です。"
+      "name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 5621,
+      "forks": 518,
+      "starsThisPeriod": 1662,
+      "summaryJa": "単一バイナリ内のオープンソース、自己ホスト型カスタマー サポート デスク。 Intercom、Zendesk、Chatwoot に代わる軽量の代替ツール。"
     },
     {
       "rank": 9,
-      "name": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "language": "C++",
-      "stars": 63077,
-      "forks": 7081,
-      "starsThisPeriod": 9653,
-      "summaryJa": "あらゆるコンシューマ ハードウェア上のビッグ AI モデル: Windows / Linux / Mac にワンクリックでインストールできます。 Strata 推論エンジンは、Intel、AMD、Nvidia、Apple のすべてのハード…"
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 7472,
+      "forks": 740,
+      "starsThisPeriod": 2090,
+      "summaryJa": "Gemini API、SDK、モデル/エージェントの対話に関するスキル"
     },
     {
       "rank": 10,
-      "name": "PurpleDoubleD/locally-uncensored",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "language": "TypeScript",
-      "stars": 8877,
-      "forks": 1204,
-      "starsThisPeriod": 3362,
-      "summaryJa": "デスクトップ用のオールインワン ローカル AI スタジオ: チャット、画像とビデオの生成、コーディング エージェントが 1 つの無料のオープンソース アプリに含まれています。 Windows と Linux。 Docker、ターミナル、ク…"
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 23452,
+      "forks": 1974,
+      "starsThisPeriod": 4510,
+      "summaryJa": "モデルを GPU、RAM、SSD 全体に分散させ、日常の Mac や PC で実行できるオープンソースの推論エンジン。 Apple Silicon、NVIDIA、AMD、Intel、または単なる CPU で動作します。"
     }
   ]
 }
